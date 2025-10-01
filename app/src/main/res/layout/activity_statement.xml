@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp"
+    tools:context="controller.StatementActivity">
+
+    <RadioGroup
+        android:id="@+id/rgFilter"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:gravity="center">
+
+        <RadioButton android:id="@+id/rbAll" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Todos" android:checked="true"/>
+        <RadioButton android:id="@+id/rbCredits" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Créditos" android:layout_marginStart="16dp"/>
+        <RadioButton android:id="@+id/rbDebits" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="Débitos" android:layout_marginStart="16dp"/>
+    </RadioGroup>
+
+    <ListView
+        android:id="@+id/lvStatement"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginTop="16dp"/>
+
+    <TextView
+        android:id="@+id/tvBalance"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Saldo: R$ 0,00"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:gravity="end"
+        android:layout_marginTop="16dp"/>
+</LinearLayout>
